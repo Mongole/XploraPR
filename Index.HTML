@@ -13,23 +13,154 @@
 	<title>Xplora - Descubre la Aventura</title>
 	<link rel="stylesheet" href="css/styles.css">
 	<script src="js/main.js" defer></script>
+
+	<!-- Tipografía externa para texto de banner -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:ital,wght@0,300;0,700;0,900;1,700&display=swap"
+		rel="stylesheet">
 </head>
 
 <body>
 	<header>
-		<div class="navbar">
+		<section class="nav-banner">
+			<!-- Overlay para ayudar al texto mantenerse visible -->
+			<div class="nav-overlay"></div>
+			<div class="nav-content">
+				<h1 class="nav-title">Xplora</h1>
+				<h2 class="nav-subtitle">Puerto Rico</h2>
+				<p class="nav-slogan">DESCUBRE LA AVENTURA</p>
+			</div>
+		</section>
+
+		<section class="navbar">
 			<nav class="navbar-tab">Home</nav>
 			<nav class="navbar-tab">Galeria</nav>
 			<nav class="navbar-tab">FAQs</nav>
 			<nav class="navbar-tab">Reservar</nav>
 			<nav class="navbar-tab">Contactenos</nav>
-		</div>
+		</section>
 	</header>
 	<main>
+		<!-- Intro Breve -->
+		<section class="main-intro">
+			<div class="intro-container">
+				<div class="intro-media" role="img" aria-label="Guía haciendo rappel en cascada en Puerto Rico"></div>
 
+				<div class="intro-card">
+					<h2 class="intro-title">Bienvenidos</h2>
+					<p class="intro-text">
+						Estamos dedicados a tours guiados alrededor de la isla. Contamos con un equipo
+						profesional, proveyendo una experiencia segura e inolvidable.
+					</p>
+					<a href="#galeria" class="intro-link">Conoce más</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Section de "Slideshow" -->
+		<section class="destinations-section">
+			<div class="destinations-header">
+				<h2 class="destinations-title">Destinos Destacados</h2>
+				<p class="destinations-subtitle">Explora algunos de nuestros recorridos alrededor de la isla</p>
+			</div>
+
+			<div class="diagonal-accordion">
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/1. Charco Azul, Patillas.jpg" alt="Charco Azul en Patillas">
+					<div class="slice-caption">
+						<span class="slice-town">Patillas</span>
+						<h3 class="slice-place">Charco Azul</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/2. Cueva Indio, Camuy.jpg" alt="Cueva del Indio en Camuy">
+					<div class="slice-caption">
+						<span class="slice-town">Camuy</span>
+						<h3 class="slice-place">Cueva Indio</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/3. Cañon en Orocovis.jpg" alt="Cañón en Orocovis">
+					<div class="slice-caption">
+						<span class="slice-town">Orocovis</span>
+						<h3 class="slice-place">Cañón</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/4. Dos Brazos, Peñuelas.jpg" alt="Cascada Dos Brazos en Peñuelas">
+					<div class="slice-caption">
+						<span class="slice-town">Peñuelas</span>
+						<h3 class="slice-place">Dos Brazos</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/5. Greyskull, Toa Alta.jpg" alt="Cueva Greyskull en Toa Alta">
+					<div class="slice-caption">
+						<span class="slice-town">Toa Alta</span>
+						<h3 class="slice-place">Greyskull</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/6. Cañon Las Bocas, Barranquitas.jpg" alt="Cañón Las Bocas en Barranquitas">
+					<div class="slice-caption">
+						<span class="slice-town">Barranquitas</span>
+						<h3 class="slice-place">Cañón Las Bocas</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/7. Rio Tanama, Utuado.jpg" alt="Tubing en Río Tanamá, Utuado">
+					<div class="slice-caption">
+						<span class="slice-town">Utuado</span>
+						<h3 class="slice-place">Río Tanamá</h3>
+					</div>
+				</article>
+			</div>
+		</section>
 	</main>
-	<footer>
+	<footer class="site-footer">
+		<div class="footer-container">
 
+			<!-- Area para unirse al mailing lsit -->
+			<div class="footer-newsletter">
+				<label for="newsletter-email" class="newsletter-label">Únete a nuestra lista de correo</label>
+				<form id="newsletter-form" class="newsletter-form">
+					<input type="email" id="newsletter-email" placeholder="Ingresa tu correo aquí*" required>
+					<button type="submit">Suscribirme</button>
+				</form>
+				<p id="newsletter-message" class="newsletter-thanks" hidden>¡Gracias por suscribirte!</p>
+			</div>
+
+			<!-- Area para redes sociales -->
+			<div class="footer-social-block">
+				<div class="social-links">
+					<a href="http://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+						title="Instagram" style="transform: scale(1.20);">
+						<img src="https://cdn-icons-png.flaticon.com/512/4138/4138124.png" alt="Instagram">
+					</a>
+					<a href="http://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+						title="Facebook">
+						<img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook">
+					</a>
+					<a href="https://whatsappbusiness.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+						title="WhatsApp">
+						<img src="https://cdn-icons-png.flaticon.com/512/15707/15707820.png" alt="WhatsApp">
+					</a>
+					<a href="https://business.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+						title="TikTok" style="filter: invert(1); transform: scale(1.05);">
+						<img src="https://cdn-icons-png.flaticon.com/512/3116/3116491.png" alt="TikTok">
+					</a>
+				</div>
+				<p class="footer-copy">© 2026 por Xplora Puerto Rico.</p>
+			</div>
+		</div>
 	</footer>
 </body>
 
