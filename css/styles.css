@@ -12,6 +12,7 @@ main {
 	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cg fill='none' stroke='%23a4d494' stroke-width='1.1' stroke-opacity='0.14'%3E%3Cpath d='M0 25 C 100 -5, 130 65, 220 35 C 310 5, 340 43, 400 25'/%3E%3Cpath d='M0 85 C 80 55, 140 135, 230 95 C 310 60, 350 103, 400 85'/%3E%3Cpath d='M0 165 C 90 130, 120 205, 210 175 C 300 145, 345 186, 400 165'/%3E%3Cpath d='M0 245 C 75 215, 150 285, 240 245 C 320 210, 360 262, 400 245'/%3E%3Cpath d='M0 325 C 95 295, 135 365, 225 330 C 310 297, 350 342, 400 325'/%3E%3Cpath d='M0 375 C 85 355, 145 398, 235 375 C 315 355, 355 387, 400 375'/%3E%3Cellipse cx='125' cy='125' rx='42' ry='16' transform='rotate(-10 125 125)'/%3E%3Cellipse cx='125' cy='125' rx='20' ry='7' transform='rotate(-10 125 125)'/%3E%3Cellipse cx='295' cy='285' rx='46' ry='18' transform='rotate(12 295 285)'/%3E%3Cellipse cx='295' cy='285' rx='22' ry='8' transform='rotate(12 295 285)'/%3E%3C/g%3E%3C/svg%3E");
 	background-repeat: repeat;
 	background-size: 400px 400px;
+	/* largo x ancho */
 }
 
 /* IMAGEN DEL BANNER Y TEXTO */
@@ -75,6 +76,7 @@ main {
 	text-transform: uppercase;
 	letter-spacing: 6px;
 	margin: 0 0 15px 0;
+	/* cada valor es un lado/dirección top/right/bottom/left */
 	color: #f4d068;
 }
 
@@ -89,6 +91,7 @@ main {
 	border-bottom: 1.5px solid rgba(164, 212, 148, 0.6);
 	display: inline-block;
 	padding: 6px 16px;
+	/* primer valor controla padding de top/bottom, segundo valor el de los lados */
 	text-transform: uppercase;
 }
 
@@ -112,6 +115,10 @@ main {
 	border-radius: 6px;
 	text-decoration: none;
 	cursor: pointer;
+	/*
+		Referencias sobre transiciones: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition
+																		https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using
+	*/
 	transition: background-color 0.2s ease;
 }
 
@@ -300,6 +307,11 @@ main {
 	left: -25%;
 	width: 150%;
 	height: 100%;
+	/*
+		Propiedades para manipular la posición de la image
+		Referencia: https://www.w3schools.com/css/css3_object-position.asp
+								https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-position
+	*/
 	object-fit: cover;
 	object-position: center;
 	transform: scale(1);
@@ -404,6 +416,10 @@ main {
 
 .events-heading {
 	font-family: 'Cinzel', 'Georgia', serif;
+	/*
+		Sizing relativo para el texto es tamaño minimo - tamaño default - tamaño maximo
+		Referencia: https://mimo.org/glossary/css/rem
+	*/
 	font-size: clamp(1.5rem, 3vw, 2.1rem);
 	font-weight: 700;
 	color: #f5ece4;
