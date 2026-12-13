@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<!--=================
+		Proyecto Final
+		Josean F. Vazquez
+		Y00424375
+===================-->
+
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Galería - Xplora Puerto Rico</title>
+
+	<link rel="stylesheet" href="../css/styles.css">
+	<link rel="stylesheet" href="../css/galeria.css">
+	<script src="../js/main.js" defer></script>
+
+	<!-- Tipografía externa para texto de banner y titulos -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:ital,wght@0,300;0,600;0,700;0,900;1,700&display=swap"
+		rel="stylesheet">
+</head>
+
+<body>
+	<header>
+		<section class="nav-banner">
+			<div class="nav-overlay"></div>
+			<div class="nav-content">
+				<h1 class="nav-title">Xplora</h1>
+				<h2 class="nav-subtitle">Puerto Rico</h2>
+				<p class="nav-slogan">DESCUBRE LA AVENTURA</p>
+			</div>
+		</section>
+
+		<nav class="navbar" aria-label="Navegación principal">
+			<a href="../index.html" class="navbar-tab">Home</a>
+			<a href="galeria.html" class="navbar-tab active" aria-current="page">Galeria</a>
+			<a href="faqs.html" class="navbar-tab">FAQs</a>
+			<a href="reservar.html" class="navbar-tab">Reservar</a>
+			<a href="contactenos.html" class="navbar-tab">Contactenos</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="gallery-section" aria-labelledby="gallery-title">
+			<header class="gallery-header">
+				<p class="eyebrow">EXPLORA LA ISLA</p>
+				<h2 id="gallery-title" class="gallery-title">Galería</h2>
+				<p class="gallery-caption">Vea un poco sobre nuestros destinos</p>
+			</header>
+
+			<!-- Collage tipo Google Photos (20 fotos y videos) ayuda de Gemini -->
+			<div class="masonry-gallery" id="masonry-gallery">
+
+				<!-- 1 -->
+				<figure class="gallery-item" data-type="image"
+					data-src="../assets/images/Gallery/Lago Guajataca, Quebradillas.jpg" data-title="Lago Guajataca, Quebradillas"
+					tabindex="0">
+					<img src="../assets/images/Gallery/Lago Guajataca, Quebradillas.jpg" alt="Lago Guajataca, Quebradillas"
+						loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Quebradillas</span>
+						<span class="gallery-place">Lago Guajataca</span>
+					</figcaption>
+				</figure>
+
+				<!-- 2 -->
+				<figure class="gallery-item" data-type="image"
+					data-src="../assets/images/Gallery/Charco el Cafe, Juana Díaz.jpg" data-title="Charco el Café, Juana Díaz"
+					tabindex="0">
+					<img src="../assets/images/Gallery/Charco el Cafe, Juana Díaz.jpg" alt="Charco el Café, Juana Díaz"
+						loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Juana Díaz</span>
+						<span class="gallery-place">Charco el Café</span>
+					</figcaption>
+				</figure>
+
+				<!-- 3 (Video) -->
+				<figure class="gallery-item is-video" data-type="video"
+					data-src="../assets/images/Gallery/Cueva el Mago, Aguas Buenas.mp4" data-title="Cueva el Mago, Aguas Buenas"
+					tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Cueva el Mago, Aguas Buenas.mp4" muted loop playsinline
+						preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Aguas Buenas</span>
+						<span class="gallery-place">Cueva el Mago</span>
+					</figcaption>
+				</figure>
+
+				<!-- 4 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/Cueva del Arco, Utuado.jpg"
+					data-title="Cueva del Arco, Utuado" tabindex="0">
+					<img src="../assets/images/Gallery/Cueva del Arco, Utuado.jpg" alt="Cueva del Arco, Utuado" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Utuado</span>
+						<span class="gallery-place">Cueva del Arco</span>
+					</figcaption>
+				</figure>
+
+				<!-- 5 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/Dos Brazos, Peñuelas.jpg"
+					data-title="Dos Brazos, Peñuelas" tabindex="0">
+					<img src="../assets/images/Gallery/Dos Brazos, Peñuelas.jpg" alt="Dos Brazos, Peñuelas" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Peñuelas</span>
+						<span class="gallery-place">Dos Brazos</span>
+					</figcaption>
+				</figure>
+
+				<!-- 6 (Video) -->
+				<figure class="gallery-item is-video" data-type="video"
+					data-src="../assets/images/Gallery/Mete Miedo, Orocovis.mp4" data-title="Mete Miedo, Orocovis" tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Mete Miedo, Orocovis.mp4" muted loop playsinline
+						preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Orocovis</span>
+						<span class="gallery-place">Mete Miedo</span>
+					</figcaption>
+				</figure>
+
+				<!-- 7 -->
+				<figure class="gallery-item" data-type="image"
+					data-src="../assets/images/Gallery/Cueva la Iglesia, Guaniquilla.jpg"
+					data-title="Cueva la Iglesia, Guaniquilla" tabindex="0">
+					<img src="../assets/images/Gallery/Cueva la Iglesia, Guaniquilla.jpg" alt="Cueva la Iglesia, Guaniquilla"
+						loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Guaniquilla</span>
+						<span class="gallery-place">Cueva la Iglesia</span>
+					</figcaption>
+				</figure>
+
+				<!-- 8 (Video) -->
+				<figure class="gallery-item is-video" data-type="video" data-src="../assets/images/Gallery/El Mango, Utuado.mp4"
+					data-title="El Mango, Utuado" tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/El Mango, Utuado.mp4" muted loop playsinline preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Utuado</span>
+						<span class="gallery-place">El Mango</span>
+					</figcaption>
+				</figure>
+
+				<!-- 9 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/El Pilon, San Sebastian.jpg"
+					data-title="El Pilón, San Sebastián" tabindex="0">
+					<img src="../assets/images/Gallery/El Pilon, San Sebastian.jpg" alt="El Pilón, San Sebastián" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">San Sebastián</span>
+						<span class="gallery-place">El Pilón</span>
+					</figcaption>
+				</figure>
+
+				<!-- 10 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/Monte Guilarte, Adjuntas.jpg"
+					data-title="Monte Guilarte, Adjuntas" tabindex="0">
+					<img src="../assets/images/Gallery/Monte Guilarte, Adjuntas.jpg" alt="Monte Guilarte, Adjuntas"
+						loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Adjuntas</span>
+						<span class="gallery-place">Monte Guilarte</span>
+					</figcaption>
+				</figure>
+
+				<!-- 11 (Video) -->
+				<figure class="gallery-item is-video" data-type="video"
+					data-src="../assets/images/Gallery/Pico Rodadero, Yauco.mp4" data-title="Pico Rodadero, Yauco" tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Pico Rodadero, Yauco.mp4" muted loop playsinline
+						preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Yauco</span>
+						<span class="gallery-place">Pico Rodadero</span>
+					</figcaption>
+				</figure>
+
+				<!-- 12 -->
+				<figure class="gallery-item" data-type="image"
+					data-src="../assets/images/Gallery/Garganta Del Diablo, Peñuelas.jpg"
+					data-title="Garganta del Diablo, Peñuelas" tabindex="0">
+					<img src="../assets/images/Gallery/Garganta Del Diablo, Peñuelas.jpg" alt="Garganta del Diablo, Peñuelas"
+						loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Peñuelas</span>
+						<span class="gallery-place">Garganta del Diablo</span>
+					</figcaption>
+				</figure>
+
+				<!-- 13 (Video) -->
+				<figure class="gallery-item is-video" data-type="video"
+					data-src="../assets/images/Gallery/Rio Añasco, Añasco.mp4" data-title="Río Añasco, Añasco" tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Rio Añasco, Añasco.mp4" muted loop playsinline
+						preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Añasco</span>
+						<span class="gallery-place">Río Añasco</span>
+					</figcaption>
+				</figure>
+
+				<!-- 14 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/GreySkull, Toa Alta.jpg"
+					data-title="GreySkull, Toa Alta" tabindex="0">
+					<img src="../assets/images/Gallery/GreySkull, Toa Alta.jpg" alt="GreySkull, Toa Alta" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Toa Alta</span>
+						<span class="gallery-place">GreySkull</span>
+					</figcaption>
+				</figure>
+
+				<!-- 15 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/Rio Cubuy, Naguabo.jpg"
+					data-title="Río Cubuy, Naguabo" tabindex="0">
+					<img src="../assets/images/Gallery/Rio Cubuy, Naguabo.jpg" alt="Río Cubuy, Naguabo" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Naguabo</span>
+						<span class="gallery-place">Río Cubuy</span>
+					</figcaption>
+				</figure>
+
+				<!-- 16 (Video) -->
+				<figure class="gallery-item is-video" data-type="video"
+					data-src="../assets/images/Gallery/Rio Cubuy Zipline, Naguabo.mp4" data-title="Río Cubuy Zipline, Naguabo"
+					tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Rio Cubuy Zipline, Naguabo.mp4" muted loop playsinline
+						preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Naguabo</span>
+						<span class="gallery-place">Río Cubuy Zipline</span>
+					</figcaption>
+				</figure>
+
+				<!-- 17 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/Los Chorros, Utuado.jpg"
+					data-title="Los Chorros, Utuado" tabindex="0">
+					<img src="../assets/images/Gallery/Los Chorros, Utuado.jpg" alt="Los Chorros, Utuado" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Utuado</span>
+						<span class="gallery-place">Los Chorros</span>
+					</figcaption>
+				</figure>
+
+				<!-- 18 (Video) -->
+				<figure class="gallery-item is-video" data-type="video" data-src="../assets/images/Gallery/Tornasol, Caguas.mp4"
+					data-title="Tornasol, Caguas" tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Tornasol, Caguas.mp4" muted loop playsinline preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Caguas</span>
+						<span class="gallery-place">Tornasol</span>
+					</figcaption>
+				</figure>
+
+				<!-- 19 -->
+				<figure class="gallery-item" data-type="image" data-src="../assets/images/Gallery/Tanama, Utuado.jpg"
+					data-title="Tanamá, Utuado" tabindex="0">
+					<img src="../assets/images/Gallery/Tanama, Utuado.jpg" alt="Tanamá, Utuado" loading="lazy">
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Utuado</span>
+						<span class="gallery-place">Tanamá</span>
+					</figcaption>
+				</figure>
+
+				<!-- 20 (Video) -->
+				<figure class="gallery-item is-video" data-type="video"
+					data-src="../assets/images/Gallery/Velo De Novia, Rio Grande.mp4" data-title="Velo de Novia, Río Grande"
+					tabindex="0">
+					<span class="video-badge" aria-hidden="true">&#9654; Video</span>
+					<video src="../assets/images/Gallery/Velo De Novia, Rio Grande.mp4" muted loop playsinline
+						preload="metadata"></video>
+					<figcaption class="gallery-overlay">
+						<span class="gallery-town">Río Grande</span>
+						<span class="gallery-place">Velo de Novia</span>
+					</figcaption>
+				</figure>
+
+			</div>
+		</section>
+	</main>
+
+	<!-- Popup / Lightbox para ver foto o video en grande -->
+	<div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption"
+		hidden>
+		<button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista previa">&times;</button>
+		<div class="lightbox-dialog">
+			<div class="lightbox-media-wrap" id="lightbox-media-wrap"></div>
+			<p class="lightbox-caption" id="lightbox-caption"></p>
+		</div>
+	</div>
+
+	<footer class="site-footer">
+		<div class="footer-container">
+
+			<!-- Area para unirse al mailing list -->
+			<div class="footer-newsletter">
+				<label for="newsletter-email" class="newsletter-label">Únete a nuestra lista de correo</label>
+				<form id="newsletter-form" class="newsletter-form">
+					<input type="email" id="newsletter-email" placeholder="Ingresa tu correo aquí*" required>
+					<button type="submit">Suscribirme</button>
+				</form>
+				<p id="newsletter-message" class="newsletter-thanks" hidden>¡Gracias por suscribirte!</p>
+			</div>
+
+			<!-- Area para redes sociales -->
+			<div class="footer-social-block">
+				<div class="social-links">
+					<a href="http://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+						title="Instagram" style="transform: scale(1.20);">
+						<img src="https://cdn-icons-png.flaticon.com/512/4138/4138124.png" alt="Instagram">
+					</a>
+					<a href="http://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+						title="Facebook">
+						<img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook">
+					</a>
+					<a href="https://whatsappbusiness.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+						title="WhatsApp">
+						<img src="https://cdn-icons-png.flaticon.com/512/15707/15707820.png" alt="WhatsApp">
+					</a>
+					<a href="https://business.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+						title="TikTok" style="filter: invert(1); transform: scale(1.05);">
+						<img src="https://cdn-icons-png.flaticon.com/512/3116/3116491.png" alt="TikTok">
+					</a>
+				</div>
+				<p class="footer-copy">© 2026 por Xplora Puerto Rico.</p>
+			</div>
+		</div>
+	</footer>
+</body>
+
+</html>

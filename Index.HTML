@@ -14,7 +14,7 @@
 	<link rel="stylesheet" href="css/styles.css">
 	<script src="js/main.js" defer></script>
 
-	<!-- Tipografía externa para texto de banner -->
+	<!-- Tipografía externa para texto de banner y titulos -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link
@@ -25,7 +25,6 @@
 <body>
 	<header>
 		<section class="nav-banner">
-			<!-- Overlay para ayudar al texto mantenerse visible -->
 			<div class="nav-overlay"></div>
 			<div class="nav-content">
 				<h1 class="nav-title">Xplora</h1>
@@ -34,16 +33,18 @@
 			</div>
 		</section>
 
-		<section class="navbar">
-			<nav class="navbar-tab">Home</nav>
-			<nav class="navbar-tab">Galeria</nav>
-			<nav class="navbar-tab">FAQs</nav>
-			<nav class="navbar-tab">Reservar</nav>
-			<nav class="navbar-tab">Contactenos</nav>
-		</section>
+		<nav class="navbar" aria-label="Navegación principal">
+			<a href="index.html" class="navbar-tab active" class="navbar-tab">Home</a>
+			<a href="pages/galeria.html" class="navbar-tab">Galeria</a>
+			<a href="pages/faqs.html" class="navbar-tab">FAQs</a>
+			<a href="pages/reservar.html" class="navbar-tab">Reservar</a>
+			<a href="pages/contactenos.html" class="navbar-tab" aria-current="page">Contactenos</a>
+		</nav>
 	</header>
 	<main>
-		<!-- Intro Breve -->
+		<!--=========
+			Intro Breve
+		===========-->
 		<section class="main-intro">
 			<div class="intro-container">
 				<div class="intro-media" role="img" aria-label="Guía haciendo rappel en cascada en Puerto Rico"></div>
@@ -59,7 +60,9 @@
 			</div>
 		</section>
 
-		<!-- Section de "Slideshow" -->
+		<!--====================
+			Sección de "Slideshow"
+		======================-->
 		<section class="destinations-section">
 			<div class="destinations-header">
 				<h2 class="destinations-title">Destinos Destacados</h2>
@@ -84,10 +87,10 @@
 				</article>
 
 				<article class="accordion-slice">
-					<img src="assets/images/SLIDESHOW/3. Cañon en Orocovis.jpg" alt="Cañón en Orocovis">
+					<img src="assets/images/SLIDESHOW/3. Salto La Plazuela, Orocovis.jpg" alt="Cañón en Orocovis">
 					<div class="slice-caption">
 						<span class="slice-town">Orocovis</span>
-						<h3 class="slice-place">Cañón</h3>
+						<h3 class="slice-place">Salto La Plazuela</h3>
 					</div>
 				</article>
 
@@ -124,11 +127,138 @@
 				</article>
 			</div>
 		</section>
+
+		<!--=========================
+			Sección de Proximos Eventos
+		===========================-->
+		<section class="events-section">
+			<h2 class="events-heading">Nuestros próximos eventos</h2>
+
+			<div class="events-carousel">
+				<!-- Flecha de navegación lado izquierdo -->
+				<button type="button" class="events-arrow events-prev" aria-label="Evento anterior">&#10094;</button>
+
+				<!-- Sliding Viewport -->
+				<div class="events-viewport">
+					<div class="events-track" id="events-track">
+
+						<!-- Evento 1: Sábado, 19 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Sábado, 19 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/Cañon Las Bocas, barranquitas.JPG"
+										alt="Cañón Las Bocas en Barranquitas">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Barranquitas, PR</span>
+										<h3 class="event-title">Cañón Las Bocas</h3>
+										<p class="event-desc">
+											Atrévete a enfrentar un nuevo reto en este tour guiado de cañonismo por Barranquitas. Un tour
+											guiado ofreciendo 6 rápeles a través del cañón Las Bocas.
+										<ul>
+											<li><B>Dificultad</B>: <span style="color: orange">Intermedio~Avanzado</span></li>
+											<li><B>Recorrido</B>: 6 hrs</li>
+										</ul>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-19" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Evento 2: Domingo, 20 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Domingo, 20 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/Charco La Iglesia, Orocovis.jpg"
+										alt="Charco La Iglesia en Orocovis">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Orocovis, PR</span>
+										<h3 class="event-title">Charco La Iglesia</h3>
+										<p class="event-desc">
+											Acompáñenos a visitar uno de los charcos más lindos en Orocovis. Estaremos haciendo hike a través
+											del río Culebras hasta llegar a Charco La Iglesia.
+											<li><B>Dificultad</B>: <span style="color: yellow">Basico~Intermedio</span></li>
+											<li><B>Recorrido</B>: 5 hrs</li>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-20" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Evento 3: Sábado, 26 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Sábado, 26 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/Cueva Alta, Utuado.jpg" alt="Cueva Alta en Utuado">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Utuado, PR</span>
+										<h3 class="event-title">Cueva Alta</h3>
+										<p class="event-desc">
+											¡Para los amantes del caving! Visitaremos una de las cuevas impresionantes del pueblo de Utuado.
+											<li><B>Dificultad</B>: <span style="color: greenyellow">Básico</span></li>
+											<li><B>Recorrido</B>: 6 hrs</li>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-26" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Evento 4: Domingo, 27 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Domingo, 27 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/via Ferrata, Naguabo.jpg" alt="Vía Ferrata en Naguabo">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Naguabo, PR</span>
+										<h3 class="event-title">Vía Ferrata</h3>
+										<p class="event-desc">
+											No te pierdas la mejor aventura que experienciarás, una aventura completa de cañonismo, zipline y
+											senderismo.
+											<li><B>Dificultad</B>: <span style="color: orangered">Avanzado~Extremo</span></li>
+											<li><B>Recorrido</B>: 7~12 hrs</li>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-27" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+					</div>
+				</div>
+
+				<!-- Flecha de navegación lado derecho -->
+				<button type="button" class="events-arrow events-next" aria-label="Siguiente evento">&#10095;</button>
+			</div>
+		</section>
 	</main>
+
+
 	<footer class="site-footer">
 		<div class="footer-container">
 
-			<!-- Area para unirse al mailing lsit -->
+			<!-- Area para unirse al mailing list -->
 			<div class="footer-newsletter">
 				<label for="newsletter-email" class="newsletter-label">Únete a nuestra lista de correo</label>
 				<form id="newsletter-form" class="newsletter-form">

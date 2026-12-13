@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<!--=================
+		Proyecto Final
+		Josean F. Vazquez
+		Y00424375
+===================-->
+
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Reservar - Xplora Puerto Rico</title>
+
+	<link rel="stylesheet" href="../css/styles.css">
+	<link rel="stylesheet" href="../css/reservar.css">
+	<script src="../js/main.js" defer></script>
+
+	<!-- Tipografía externa para texto de banner y títulos -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:ital,wght@0,300;0,600;0,700;0,900;1,700&display=swap"
+		rel="stylesheet">
+</head>
+
+<body>
+	<header>
+		<section class="nav-banner">
+			<div class="nav-overlay"></div>
+			<div class="nav-content">
+				<h1 class="nav-title">Xplora</h1>
+				<h2 class="nav-subtitle">Puerto Rico</h2>
+				<p class="nav-slogan">DESCUBRE LA AVENTURA</p>
+			</div>
+		</section>
+
+		<nav class="navbar" aria-label="Navegación principal">
+			<a href="../index.html" class="navbar-tab">Home</a>
+			<a href="galeria.html" class="navbar-tab">Galeria</a>
+			<a href="faqs.html" class="navbar-tab">FAQs</a>
+			<a href="reservar.html" class="navbar-tab active" aria-current="page">Reservar</a>
+			<a href="contactenos.html" class="navbar-tab">Contactenos</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="reserve-section" aria-labelledby="reserve-title">
+			<header class="reserve-header">
+				<p class="eyebrow">CALENDARIO DE EXCURSIONES</p>
+				<h2 id="reserve-title" class="reserve-title">Reserva tu Aventura</h2>
+				<p class="reserve-subtitle">Selecciona una de las fechas disponibles en el calendario para ver los detalles del
+					recorrido y separar tu espacio.</p>
+			</header>
+
+			<!--===========================================================================================
+				Contenedor del Calendario Interactivo
+				Referencia: https://www.geeksforgeeks.org/web-templates/design-a-calendar-using-html-and-css/
+										https://aonghusstorey.com/blog/calendar-with-html-details-element/
+										https://dev.to/wizdomtek/creating-a-dynamic-calendar-using-html-css-and-javascript-29m
+			=============================================================================================-->
+			<div class="calendar-card">
+				<div class="calendar-topbar">
+					<h3 class="calendar-month">Diciembre 2026</h3>
+					<div class="calendar-legend">
+						<span class="legend-item">
+							<span class="legend-dot available"></span> Fecha disponible (haz clic)
+						</span>
+						<span class="legend-item">
+							<span class="legend-dot unavailable"></span> Sin recorrido programado
+						</span>
+					</div>
+				</div>
+
+				<!-- header para la semana -->
+				<div class="calendar-weekdays" aria-hidden="true">
+					<span>Dom</span>
+					<span>Lun</span>
+					<span>Mar</span>
+					<span>Mié</span>
+					<span>Jue</span>
+					<span>Vie</span>
+					<span>Sáb</span>
+				</div>
+
+				<!-- tabla para el mes de diciembre -->
+				<div class="calendar-grid" role="grid" aria-label="Calendario de diciembre 2026">
+					<!-- fechas vacias de noviembre -->
+					<div class="cal-cell is-empty" aria-hidden="true"></div>
+					<div class="cal-cell is-empty" aria-hidden="true"></div>
+
+					<!-- Fechas del 1 al 18 de diciembre -->
+					<div class="cal-cell is-disabled"><span class="cal-num">1</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">2</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">3</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">4</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">5</span></div>
+
+					<div class="cal-cell is-disabled"><span class="cal-num">6</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">7</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">8</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">9</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">10</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">11</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">12</span></div>
+
+					<div class="cal-cell is-disabled"><span class="cal-num">13</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">14</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">15</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">16</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">17</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">18</span></div>
+
+					<!-- Sábado 19 ~evento -->
+					<button type="button" class="cal-cell is-available" data-event-id="2026-12-19"
+						aria-label="Sábado 19 de diciembre: Cañón Las Bocas, Barranquitas">
+						<span class="cal-num">19</span>
+						<span class="cal-event-tag">Cañón Las Bocas</span>
+						<span class="cal-event-town">Barranquitas</span>
+					</button>
+
+					<!-- Domingo 20 ~evento -->
+					<button type="button" class="cal-cell is-available" data-event-id="2026-12-20"
+						aria-label="Domingo 20 de diciembre: Charco La Iglesia, Orocovis">
+						<span class="cal-num">20</span>
+						<span class="cal-event-tag">Charco La Iglesia</span>
+						<span class="cal-event-town">Orocovis</span>
+					</button>
+
+					<!-- Fechas del 21 al 25 de diciembre -->
+					<div class="cal-cell is-disabled"><span class="cal-num">21</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">22</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">23</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">24</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">25</span></div>
+
+					<!-- Sábado 26 ~evento -->
+					<button type="button" class="cal-cell is-available" data-event-id="2026-12-26"
+						aria-label="Sábado 26 de diciembre: Cueva Alta, Utuado">
+						<span class="cal-num">26</span>
+						<span class="cal-event-tag">Cueva Alta</span>
+						<span class="cal-event-town">Utuado</span>
+					</button>
+
+					<!-- Domingo 27 ~evento -->
+					<button type="button" class="cal-cell is-available" data-event-id="2026-12-27"
+						aria-label="Domingo 27 de diciembre: Vía Ferrata, Naguabo">
+						<span class="cal-num">27</span>
+						<span class="cal-event-tag">Vía Ferrata</span>
+						<span class="cal-event-town">Naguabo</span>
+					</button>
+
+					<!-- Fechas del 28 al 31 de diciembre -->
+					<div class="cal-cell is-disabled"><span class="cal-num">28</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">29</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">30</span></div>
+					<div class="cal-cell is-disabled"><span class="cal-num">31</span></div>
+
+					<!-- Días vacios de enero -->
+					<div class="cal-cell is-empty" aria-hidden="true"></div>
+					<div class="cal-cell is-empty" aria-hidden="true"></div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- ==========================================================================================
+	     POPUP LANDSCAPE DE DETALLES Y RESERVACIÓN (OPCIÓN A) <-Gemini (se me dificultan los popup/modal)
+	     ======================================================================================= -->
+	<div class="event-modal-backdrop" id="event-modal" role="dialog" aria-modal="true" aria-labelledby="modal-event-title"
+		hidden>
+		<div class="event-modal-shell">
+			<button type="button" class="event-modal-close" id="event-modal-close"
+				aria-label="Cerrar ventana">&times;</button>
+
+			<!-- Encabezado con imagen panorámica de fondo -->
+			<div class="modal-hero" id="modal-hero-bg">
+				<div class="modal-hero-overlay"></div>
+				<div class="modal-hero-text">
+					<span class="modal-date-pill" id="modal-event-date">Sábado, 19 de diciembre de 2026</span>
+					<h3 class="modal-event-title" id="modal-event-title">Cañón Las Bocas</h3>
+				</div>
+			</div>
+
+			<!-- Cuerpo Landscape: Especificaciones a la izquierda + Tarjeta flotante a la derecha -->
+			<div class="modal-body-grid">
+				<!-- Columna Izquierda: Datos Técnicos del Tour -->
+				<div class="modal-specs-panel">
+					<h4 class="specs-heading">Detalles del Recorrido</h4>
+					<dl class="specs-list">
+						<div class="spec-row">
+							<dt>Pueblo</dt>
+							<dd id="modal-town">Barranquitas, PR</dd>
+						</div>
+						<div class="spec-row">
+							<dt>Lugar</dt>
+							<dd id="modal-spot">Cañón Las Bocas</dd>
+						</div>
+						<div class="spec-row">
+							<dt>Dificultad</dt>
+							<dd><span class="difficulty-badge" id="modal-difficulty">Intermedio~Avanzado</span></dd>
+						</div>
+						<div class="spec-row">
+							<dt>Duración estimada</dt>
+							<dd id="modal-duration">6 horas</dd>
+						</div>
+						<div class="spec-row price-row">
+							<dt>Costo por persona</dt>
+							<dd class="modal-price" id="modal-price">$120</dd>
+						</div>
+					</dl>
+				</div>
+
+				<!-- Columna Derecha: Tarjeta Flotante (Paso 1: Descripción / Paso 2: Mini-Formulario) -->
+				<div class="modal-floating-card">
+					<!-- PASO 1: Descripción y Botón "Separar fecha" -->
+					<div class="floating-step" id="modal-step-details">
+						<div>
+							<p class="floating-eyebrow">SOBRE ESTA AVENTURA</p>
+							<p class="floating-description" id="modal-description"></p>
+						</div>
+
+						<div class="floating-footer">
+							<div class="floating-price-summary">
+								<span>Total p/p</span>
+								<strong id="modal-price-repeat">$120</strong>
+							</div>
+							<button type="button" class="btn-separar" id="btn-start-booking">Separar fecha</button>
+						</div>
+					</div>
+
+					<!-- PASO 2: Mini-Formulario de Reservación -->
+					<form class="floating-step" id="modal-step-form" hidden>
+						<div class="booking-form-header">
+							<button type="button" class="btn-back-details" id="btn-back-details">&#8592; Volver a detalles</button>
+							<span class="booking-step-tag">Paso 2 de 2</span>
+						</div>
+
+						<div class="booking-fields">
+							<label for="booking-name">Nombre completo</label>
+							<input type="text" id="booking-name" placeholder="Tu nombre y apellido" required>
+
+							<div class="booking-row-two">
+								<div>
+									<label for="booking-email">Correo electrónico</label>
+									<input type="email" id="booking-email" placeholder="correo@ejemplo.com" required>
+								</div>
+								<div>
+									<label for="booking-guests">Participantes</label>
+									<select id="booking-guests">
+										<option value="1">1 persona</option>
+										<option value="2">2 personas</option>
+										<option value="3">3 personas</option>
+										<option value="4">4 personas</option>
+										<option value="5">5 personas</option>
+										<option value="6">6 personas</option>
+									</select>
+								</div>
+							</div>
+						</div>
+
+						<div class="floating-footer">
+							<div class="floating-price-summary">
+								<span>Total estimado</span>
+								<strong id="booking-total">$120</strong>
+							</div>
+							<button type="submit" class="btn-separar">Confirmar cupo</button>
+						</div>
+					</form>
+
+					<!-- PASO 3: Confirmación de Demostración -->
+					<div class="floating-step booking-confirmed" id="modal-step-confirmed" hidden>
+						<div class="confirmed-badge">&#10003; Cupo Separado</div>
+						<h4 class="confirmed-title" id="confirmed-headline">¡Tu espacio está reservado!</h4>
+						<p class="confirmed-text" id="confirmed-summary"></p>
+						<p class="demo-disclaimer">Demostración visual: no se realizó ningún cobro real.</p>
+						<div class="floating-footer">
+							<button type="button" class="btn-separar" id="btn-done-booking">Listo</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<footer class="site-footer">
+		<div class="footer-container">
+
+			<!-- Area para unirse al mailing list -->
+			<div class="footer-newsletter">
+				<label for="newsletter-email" class="newsletter-label">Únete a nuestra lista de correo</label>
+				<form id="newsletter-form" class="newsletter-form">
+					<input type="email" id="newsletter-email" placeholder="Ingresa tu correo aquí*" required>
+					<button type="submit">Suscribirme</button>
+				</form>
+				<p id="newsletter-message" class="newsletter-thanks" hidden>¡Gracias por suscribirte!</p>
+			</div>
+
+			<!-- Area para redes sociales -->
+			<div class="footer-social-block">
+				<div class="social-links">
+					<a href="http://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+						title="Instagram" style="transform: scale(1.20);">
+						<img src="https://cdn-icons-png.flaticon.com/512/4138/4138124.png" alt="Instagram">
+					</a>
+					<a href="http://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+						title="Facebook">
+						<img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook">
+					</a>
+					<a href="https://whatsappbusiness.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+						title="WhatsApp">
+						<img src="https://cdn-icons-png.flaticon.com/512/15707/15707820.png" alt="WhatsApp">
+					</a>
+					<a href="https://business.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+						title="TikTok" style="filter: invert(1); transform: scale(1.05);">
+						<img src="https://cdn-icons-png.flaticon.com/512/3116/3116491.png" alt="TikTok">
+					</a>
+				</div>
+				<p class="footer-copy">© 2026 por Xplora Puerto Rico.</p>
+			</div>
+		</div>
+	</footer>
+</body>
+
+</html>

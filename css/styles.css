@@ -18,7 +18,7 @@ main {
 .nav-banner {
 	position: relative;
 	width: 100%;
-	height: 40vh;
+	height: 30vh;
 	min-height: 320px;
 	max-height: 600px;
 	background-image: url("../assets/images/Banner.jpg");
@@ -122,6 +122,12 @@ main {
 
 .navbar-tab:active {
 	background-color: rgb(34, 23, 17);
+}
+
+.navbar-tab.active {
+	background-color: rgb(90, 61, 46);
+	color: #f4d068;
+	box-shadow: inset 0 -2px 0 #f4d068;
 }
 
 
@@ -270,7 +276,6 @@ main {
 	flex: 1;
 	height: 100%;
 	overflow: hidden;
-	/* Extend first & last slices slightly past the edges to hide outer corners */
 	margin: 0 -2px;
 	border-left: 3px solid rgb(7, 29, 7);
 	border-right: 3px solid rgb(7, 29, 7);
@@ -288,7 +293,7 @@ main {
 	padding-right: 52px;
 }
 
-/* Counter-skew the image so waterfalls and climbers stay upright */
+/* Default zoom para el slideshow */
 .accordion-slice img {
 	position: absolute;
 	top: 0;
@@ -302,12 +307,22 @@ main {
 	transition: transform 0.6s ease, filter 0.4s ease;
 }
 
-/* Images 2 (Cueva Indio) & 4 (Dos Brazos): zoom toward the base */
-.accordion-slice:nth-child(2) img,
-.accordion-slice:nth-child(3) img,
+/* Zoom Salto La Plazuela */
+.accordion-slice:nth-child(3) img {
+	object-position: 50% 65%;
+	transform-origin: 50% 65%;
+}
+
+/* Zoom para Cueva indio */
+.accordion-slice:nth-child(2) img {
+	object-position: 50% 74%;
+	transform-origin: 50% 74%;
+}
+
+/* Zoom para Dos Brazos */
 .accordion-slice:nth-child(4) img {
-	object-position: center bottom;
-	transform-origin: center bottom;
+	object-position: 50% 80%;
+	transform-origin: 50% 80%;
 }
 
 .accordion-slice:hover img {
@@ -341,13 +356,11 @@ main {
 	filter: brightness(1.05);
 }
 
-/* Counter-skewed text caption */
 .slice-caption {
 	position: absolute;
 	bottom: 24px;
 	left: 34px;
 	z-index: 2;
-	transform: skewX(11deg);
 	opacity: 0;
 	translate: 0 12px;
 	white-space: nowrap;
@@ -378,6 +391,185 @@ main {
 	color: #ffffff;
 	margin: 0;
 	text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+
+
+/* SECCIÓN 3: PRÓXIMOS EVENTOS (CARRUSEL COMPACTO) */
+.events-section {
+	max-width: 1020px;
+	margin: 0 auto;
+	padding: 0 24px 85px;
+}
+
+.events-heading {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: clamp(1.5rem, 3vw, 2.1rem);
+	font-weight: 700;
+	color: #f5ece4;
+	text-align: left;
+	margin: 0 0 18px 0;
+	letter-spacing: 1.5px;
+}
+
+/* Contenedor princial de eventos */
+.events-carousel {
+	display: flex;
+	align-items: stretch;
+	background-color: rgb(11, 38, 11);
+	border: 1px solid rgba(164, 212, 148, 0.25);
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo para flechas de navegación */
+.events-arrow {
+	flex: 0 0 44px;
+	background-color: rgb(46, 32, 23);
+	color: #f5ece4;
+	border: none;
+	font-size: 20px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.events-arrow:hover {
+	background-color: rgb(90, 61, 46);
+	color: #f4d068;
+}
+
+.events-arrow:active {
+	background-color: rgb(34, 23, 17);
+}
+
+/* Sliding Window por Gemini */
+.events-viewport {
+	flex: 1;
+	overflow: hidden;
+}
+
+.events-track {
+	display: flex;
+	transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.event-slide {
+	flex: 0 0 100%;
+	box-sizing: border-box;
+	padding: 20px 28px 24px;
+}
+
+.event-slide:nth-child(1) .event-image-box img {
+	object-position: 50% 62%;
+}
+
+/* Fecha del evento */
+.event-date {
+	text-align: center;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #f4d068;
+	margin: 0 0 16px 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid rgba(164, 212, 148, 0.18);
+}
+
+/* Contenedor interno de eventos */
+.event-body {
+	display: flex;
+	align-items: stretch;
+	gap: 26px;
+}
+
+.event-image-box {
+	flex: 0 0 250px;
+	aspect-ratio: 4 / 3;
+	border-radius: 4px;
+	overflow: hidden;
+	border: 1px solid rgba(164, 212, 148, 0.22);
+}
+
+.event-image-box img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center center;
+	/* cambia como se posiciona la imagen del evento */
+	display: block;
+}
+
+/* Estilo del area para descripcion de eventos */
+.event-details {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 14px;
+}
+
+.event-details li {
+	font-size: 13px;
+	color: #fff;
+}
+
+.event-location {
+	display: block;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 11.5px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #a4d494;
+	margin-bottom: 4px;
+}
+
+.event-title {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: 21px;
+	font-weight: 700;
+	color: #ffffff;
+	margin: 0 0 8px 0;
+}
+
+.event-desc {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 14.5px;
+	line-height: 1.6;
+	color: rgba(245, 236, 228, 0.9);
+	margin: 0;
+}
+
+.event-actions {
+	display: flex;
+	justify-content: flex-end;
+}
+
+/* Estilo para el botón de reservar eventos */
+.event-btn {
+	display: inline-block;
+	background-color: #f4d068;
+	color: rgb(11, 38, 11);
+	font-family: 'Montserrat', sans-serif;
+	font-size: 13.5px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	text-decoration: none;
+	padding: 9px 24px;
+	border-radius: 999px;
+	transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.event-btn:hover {
+	background-color: #ffffff;
+	transform: translateY(-1px);
 }
 
 
@@ -597,5 +789,28 @@ main {
 
 	.slice-place {
 		font-size: 18px;
+	}
+
+	.events-section {
+		padding: 0 16px 60px;
+	}
+
+	.events-arrow {
+		flex: 0 0 32px;
+		font-size: 16px;
+	}
+
+	.event-slide {
+		padding: 16px 14px 20px;
+	}
+
+	.event-body {
+		flex-direction: column;
+		gap: 14px;
+	}
+
+	.event-image-box {
+		flex: none;
+		width: 100%;
 	}
 }

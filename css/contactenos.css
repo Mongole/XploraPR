@@ -1,0 +1,230 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS: PÁGINA CONTÁCTENOS
+   ========================================= */
+
+/* Sección 1: Presentación del Guía */
+.guide-brief-section {
+	max-width: 1060px;
+	margin: 0 auto;
+	padding: 55px 24px 32px;
+}
+
+.guide-brief-card {
+	background-color: rgb(11, 38, 11);
+	border: 1px solid rgba(164, 212, 148, 0.25);
+	border-left: 4px solid #f4d068;
+	border-radius: 6px;
+	padding: 36px 44px;
+	box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+.eyebrow {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 2.5px;
+	text-transform: uppercase;
+	color: #f4d068;
+	margin: 0 0 8px 0;
+}
+
+.guide-brief-title {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+	font-weight: 700;
+	color: #f5ece4;
+	margin: 0 0 14px 0;
+}
+
+.guide-brief-text {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 15.5px;
+	line-height: 1.75;
+	color: rgba(245, 236, 228, 0.92);
+	margin: 0;
+	max-width: 72ch;
+}
+
+/* Sección 2: Detalles de Contacto y Formulario */
+.contact-section {
+	max-width: 1060px;
+	margin: 0 auto;
+	padding: 12px 24px 85px;
+	display: grid;
+	grid-template-columns: 1fr 1.15fr;
+	gap: 32px;
+	align-items: start;
+}
+
+.contact-details,
+.contact-form {
+	background-color: rgb(11, 38, 11);
+	border: 1px solid rgba(164, 212, 148, 0.25);
+	border-radius: 6px;
+	padding: 36px 40px;
+	box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+	color: #f5ece4;
+}
+
+.contact-details h2 {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: clamp(1.5rem, 2.8vw, 2rem);
+	color: #ffffff;
+	margin: 0 0 12px 0;
+}
+
+.contact-details > p {
+	font-size: 15px;
+	line-height: 1.65;
+	color: rgba(245, 236, 228, 0.9);
+	margin: 0 0 24px 0;
+}
+
+.contact-list {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	margin: 0 0 24px 0;
+	padding: 20px 0;
+	border-top: 1px solid rgba(164, 212, 148, 0.18);
+	border-bottom: 1px solid rgba(164, 212, 148, 0.18);
+}
+
+.contact-list dt {
+	font-size: 11.5px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #a4d494;
+	margin-bottom: 4px;
+}
+
+.contact-list dd {
+	margin: 0;
+	font-size: 15.5px;
+	color: #f5ece4;
+}
+
+.contact-list a {
+	color: #f4d068;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.contact-list a:hover {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+.demo-note,
+.form-note {
+	font-size: 13px;
+	font-style: italic;
+	color: rgba(245, 236, 228, 0.68);
+	margin: 0;
+}
+
+.contact-form {
+	display: flex;
+	flex-direction: column;
+}
+
+.contact-form h3 {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: 22px;
+	color: #ffffff;
+	margin: 0 0 6px 0;
+}
+
+.contact-form .form-note {
+	margin-bottom: 20px;
+}
+
+.contact-form label {
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+	color: #f5ece4;
+	margin: 12px 0 6px 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+	background-color: rgba(7, 29, 7, 0.75);
+	border: 1px solid rgba(164, 212, 148, 0.35);
+	border-radius: 4px;
+	color: #ffffff;
+	padding: 11px 14px;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 14.5px;
+	outline: none;
+	transition: border-color 0.2s ease;
+}
+
+.contact-form textarea {
+	resize: vertical;
+	min-height: 110px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+	color: rgba(245, 236, 228, 0.55);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+	border-color: #f4d068;
+}
+
+.submit-button {
+	margin-top: 22px;
+	align-self: flex-start;
+	background-color: #f4d068;
+	color: rgb(11, 38, 11);
+	border: none;
+	border-radius: 999px;
+	padding: 12px 26px;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.submit-button:hover {
+	background-color: #ffffff;
+	transform: translateY(-1px);
+}
+
+.form-status {
+	margin: 14px 0 0 0;
+	font-size: 14px;
+	color: #a4d494;
+	min-height: 20px;
+}
+
+/* Adaptación móvil */
+@media (max-width: 600px) {
+	.guide-brief-section {
+		padding: 36px 16px 20px;
+	}
+
+	.guide-brief-card,
+	.contact-details,
+	.contact-form {
+		padding: 26px 22px;
+	}
+
+	.contact-section {
+		grid-template-columns: 1fr;
+		padding: 10px 16px 60px;
+		gap: 22px;
+	}
+
+	.submit-button {
+		width: 100%;
+		text-align: center;
+	}
+}

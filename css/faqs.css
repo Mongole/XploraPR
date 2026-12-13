@@ -1,0 +1,203 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS: PÁGINA PREGUNTAS FRECUENTES
+   ========================================= */
+
+.faqs-section {
+	max-width: 860px;
+	margin: 0 auto;
+	padding: 55px 24px 85px;
+}
+
+.faqs-header {
+	text-align: center;
+	margin-bottom: 36px;
+}
+
+.eyebrow {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 2.5px;
+	text-transform: uppercase;
+	color: #f4d068;
+	margin: 0 0 8px 0;
+}
+
+.faqs-title {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+	font-weight: 700;
+	color: #f5ece4;
+	margin: 0 0 10px 0;
+	letter-spacing: 1.5px;
+}
+
+.faqs-intro {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 15px;
+	color: rgba(245, 236, 228, 0.82);
+	margin: 0;
+}
+
+/* Caja que agrupa todos los acordeones */
+.acordeon-grupo {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+/* Tarjeta individual de cada pregunta */
+.acordeon {
+	background-color: rgb(11, 38, 11);
+	border: 1px solid rgba(164, 212, 148, 0.28);
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+	transition: border-color 0.25s ease;
+}
+
+.acordeon.abierto {
+	border-color: rgba(244, 208, 104, 0.55);
+}
+
+.acordeon-titulo {
+	margin: 0;
+}
+
+/* Botón interactivo de la pregunta */
+.acordeon-btn {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	width: 100%;
+	min-height: 58px;
+	padding: 15px 22px;
+	border: 0;
+	background-color: rgb(11, 38, 11);
+	color: #f5ece4;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 16px;
+	font-weight: 700;
+	text-align: left;
+	letter-spacing: 0.01em;
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.acordeon-btn:hover {
+	background-color: rgb(19, 56, 19);
+	color: #f4d068;
+}
+
+.acordeon-btn:focus-visible {
+	outline: 2px solid #f4d068;
+	outline-offset: -2px;
+}
+
+/* Estado abierto: cabecera en tono tierra/café como la barra de navegación */
+.acordeon.abierto>.acordeon-titulo>.acordeon-btn {
+	background-color: rgb(46, 32, 23);
+	color: #f4d068;
+	border-bottom: 1px solid rgba(244, 208, 104, 0.25);
+}
+
+/* Ícono "+" que gira a "−" al abrir */
+.acordeon-icono {
+	position: relative;
+	flex-shrink: 0;
+	width: 18px;
+	height: 18px;
+	color: #a4d494;
+}
+
+.acordeon.abierto>.acordeon-titulo .acordeon-icono {
+	color: #f4d068;
+}
+
+.acordeon-icono::before,
+.acordeon-icono::after {
+	content: "";
+	position: absolute;
+	background: currentColor;
+	border-radius: 2px;
+	transition: transform 0.3s ease;
+}
+
+.acordeon-icono::before {
+	top: 8px;
+	left: 0;
+	width: 18px;
+	height: 2.5px;
+}
+
+.acordeon-icono::after {
+	top: 0;
+	left: 8px;
+	width: 2.5px;
+	height: 18px;
+}
+
+.acordeon.abierto>.acordeon-titulo .acordeon-icono::after {
+	transform: rotate(90deg);
+}
+
+/* Panel desplegable con transición suave */
+.acordeon-panel {
+	display: grid;
+	grid-template-rows: 0fr;
+	visibility: hidden;
+	transition: grid-template-rows 0.3s ease, visibility 0.3s;
+}
+
+.acordeon.abierto>.acordeon-panel {
+	grid-template-rows: 1fr;
+	visibility: visible;
+}
+
+.acordeon-interior {
+	overflow: hidden;
+	min-height: 0;
+}
+
+.acordeon-contenido {
+	padding: 18px 22px 22px;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 15px;
+	line-height: 1.7;
+	color: rgba(245, 236, 228, 0.92);
+}
+
+.acordeon-contenido p {
+	margin: 0 0 10px;
+}
+
+.acordeon-contenido p:last-child {
+	margin-bottom: 0;
+}
+
+/* Adaptación móvil */
+@media (max-width: 600px) {
+	.faqs-section {
+		padding: 36px 16px 60px;
+	}
+
+	.acordeon-btn {
+		padding: 14px 16px;
+		font-size: 15px;
+	}
+
+	.acordeon-contenido {
+		padding: 16px;
+		font-size: 14.5px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.acordeon-panel,
+	.acordeon-icono::before,
+	.acordeon-icono::after {
+		transition: none;
+	}
+}

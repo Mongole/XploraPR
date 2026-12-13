@@ -1,0 +1,246 @@
+.gallery-section {
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 55px 24px 85px;
+}
+
+.gallery-header {
+	text-align: center;
+	margin-bottom: 38px;
+}
+
+.eyebrow {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 2.5px;
+	text-transform: uppercase;
+	color: #f4d068;
+	margin: 0 0 8px 0;
+}
+
+.gallery-title {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+	font-weight: 700;
+	color: #f5ece4;
+	margin: 0 0 10px 0;
+	letter-spacing: 1.5px;
+}
+
+.gallery-caption {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 15.5px;
+	color: rgba(245, 236, 228, 0.85);
+	margin: 0;
+}
+
+/* Collage Masonry estilo Google Photos */
+.masonry-gallery {
+	column-count: 4;
+	column-gap: 14px;
+}
+
+.gallery-item {
+	position: relative;
+	display: inline-block;
+	width: 100%;
+	margin: 0 0 14px 0;
+	break-inside: avoid;
+	border-radius: 6px;
+	overflow: hidden;
+	background-color: rgb(11, 38, 11);
+	border: 1px solid rgba(164, 212, 148, 0.22);
+	box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+	cursor: pointer;
+	transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-item:hover,
+.gallery-item:focus-visible {
+	transform: translateY(-2px);
+	border-color: rgba(244, 208, 104, 0.65);
+	box-shadow: 0 14px 30px rgba(0, 0, 0, 0.65);
+	outline: none;
+}
+
+.gallery-item img,
+.gallery-item video {
+	width: 100%;
+	height: auto;
+	display: block;
+	transition: transform 0.45s ease, filter 0.35s ease;
+}
+
+.gallery-item:hover img,
+.gallery-item:hover video {
+	transform: scale(1.03);
+	filter: brightness(0.92);
+}
+
+/* Etiqueta discreta para identificar videos en el collage */
+.video-badge {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	z-index: 2;
+	background-color: rgba(7, 29, 7, 0.82);
+	border: 1px solid rgba(244, 208, 104, 0.55);
+	color: #f4d068;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	padding: 4px 10px;
+	border-radius: 999px;
+	pointer-events: none;
+}
+
+/* Ubicación que aparece al pasar el cursor */
+.gallery-overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	padding: 16px 18px;
+	background: linear-gradient(to top,
+			rgba(7, 29, 7, 0.92) 0%,
+			rgba(7, 29, 7, 0.35) 45%,
+			transparent 75%);
+	opacity: 0;
+	transition: opacity 0.28s ease;
+	pointer-events: none;
+}
+
+.gallery-item:hover .gallery-overlay,
+.gallery-item:focus-visible .gallery-overlay {
+	opacity: 1;
+}
+
+.gallery-town {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #f4d068;
+	margin-bottom: 3px;
+}
+
+.gallery-place {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: 17px;
+	font-weight: 700;
+	color: #ffffff;
+	text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+/* =========================================
+   POPUP LIGHTBOX (VISTA AMPLIADA)
+   ========================================= */
+.lightbox-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 1000;
+	background-color: rgba(4, 15, 4, 0.92);
+	backdrop-filter: blur(4px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+.lightbox-modal[hidden] {
+	display: none;
+}
+
+.lightbox-close {
+	position: fixed;
+	top: 18px;
+	right: 24px;
+	z-index: 1002;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 1px solid rgba(244, 208, 104, 0.5);
+	background-color: rgb(46, 32, 23);
+	color: #f4d068;
+	font-size: 28px;
+	line-height: 1;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.lightbox-close:hover {
+	background-color: rgb(90, 61, 46);
+	color: #ffffff;
+	transform: scale(1.06);
+}
+
+.lightbox-dialog {
+	max-width: 92vw;
+	max-height: 90vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+}
+
+.lightbox-media-wrap img,
+.lightbox-media-wrap video {
+	max-width: 90vw;
+	max-height: 78vh;
+	width: auto;
+	height: auto;
+	border-radius: 6px;
+	border: 1px solid rgba(164, 212, 148, 0.35);
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+	display: block;
+}
+
+.lightbox-caption {
+	font-family: 'Cinzel', 'Georgia', serif;
+	font-size: 19px;
+	font-weight: 700;
+	color: #f4d068;
+	letter-spacing: 1px;
+	margin: 0;
+	text-align: center;
+}
+
+/* Adaptación tablet y móvil */
+@media (max-width: 960px) {
+	.masonry-gallery {
+		column-count: 3;
+	}
+}
+
+@media (max-width: 600px) {
+	.gallery-section {
+		padding: 36px 14px 60px;
+	}
+
+	.masonry-gallery {
+		column-count: 2;
+		column-gap: 10px;
+	}
+
+	.gallery-item {
+		margin-bottom: 10px;
+	}
+
+	.gallery-overlay {
+		opacity: 1;
+		padding: 10px 12px;
+	}
+
+	.gallery-place {
+		font-size: 14px;
+	}
+}
