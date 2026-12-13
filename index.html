@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<!--=================
+		Proyecto Final
+		Josean F. Vazquez
+		Y00424375
+===================-->
+
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Xplora - Descubre la Aventura</title>
+
+	<link rel="stylesheet" href="css/styles.css">
+	<script src="js/main.js" defer></script>
+
+	<!-- Tipografía externa para texto de banner y titulos -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:ital,wght@0,300;0,700;0,900;1,700&display=swap"
+		rel="stylesheet">
+</head>
+
+<body>
+	<header>
+		<section class="nav-banner">
+			<div class="nav-overlay"></div>
+			<div class="nav-content">
+				<h1 class="nav-title">Xplora</h1>
+				<h2 class="nav-subtitle">Puerto Rico</h2>
+				<p class="nav-slogan">DESCUBRE LA AVENTURA</p>
+			</div>
+		</section>
+
+		<nav class="navbar" aria-label="Navegación principal">
+			<a href="index.html" class="navbar-tab active" class="navbar-tab">Inicio</a>
+			<a href="pages/galeria.html" class="navbar-tab">Galería</a>
+			<a href="pages/faqs.html" class="navbar-tab">FAQs</a>
+			<a href="pages/reservar.html" class="navbar-tab">Reservar</a>
+			<a href="pages/contactenos.html" class="navbar-tab" aria-current="page">Contáctenos</a>
+		</nav>
+	</header>
+	<main>
+		<!--=========
+			Intro Breve
+		===========-->
+		<section class="main-intro">
+			<div class="intro-container">
+				<div class="intro-media" role="img" aria-label="Guía haciendo rappel en cascada en Puerto Rico"></div>
+
+				<div class="intro-card">
+					<h2 class="intro-title">Bienvenidos</h2>
+					<p class="intro-text">
+						Estamos dedicados a tours guiados alrededor de la isla. Contamos con un equipo
+						profesional, proveyendo una experiencia segura e inolvidable.
+					</p>
+					<a href="#galeria" class="intro-link">Conoce más</a>
+				</div>
+			</div>
+		</section>
+
+		<!--====================
+			Sección de "Slideshow"
+		======================-->
+		<section class="destinations-section">
+			<div class="destinations-header">
+				<h2 class="destinations-title">Destinos Destacados</h2>
+				<p class="destinations-subtitle">Explora algunos de nuestros recorridos alrededor de la isla</p>
+			</div>
+
+			<div class="diagonal-accordion">
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/1. Charco Azul, Patillas.jpg" alt="Charco Azul en Patillas">
+					<div class="slice-caption">
+						<span class="slice-town">Patillas</span>
+						<h3 class="slice-place">Charco Azul</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/2. Cueva Indio, Camuy.jpg" alt="Cueva del Indio en Camuy">
+					<div class="slice-caption">
+						<span class="slice-town">Camuy</span>
+						<h3 class="slice-place">Cueva Indio</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/3. Salto La Plazuela, Orocovis.jpg" alt="Cañón en Orocovis">
+					<div class="slice-caption">
+						<span class="slice-town">Orocovis</span>
+						<h3 class="slice-place">Salto La Plazuela</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/4. Dos Brazos, Peñuelas.jpg" alt="Cascada Dos Brazos en Peñuelas">
+					<div class="slice-caption">
+						<span class="slice-town">Peñuelas</span>
+						<h3 class="slice-place">Dos Brazos</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/5. Greyskull, Toa Alta.jpg" alt="Cueva Greyskull en Toa Alta">
+					<div class="slice-caption">
+						<span class="slice-town">Toa Alta</span>
+						<h3 class="slice-place">Greyskull</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/6. Cañon Las Bocas, Barranquitas.jpg" alt="Cañón Las Bocas en Barranquitas">
+					<div class="slice-caption">
+						<span class="slice-town">Barranquitas</span>
+						<h3 class="slice-place">Cañón Las Bocas</h3>
+					</div>
+				</article>
+
+				<article class="accordion-slice">
+					<img src="assets/images/SLIDESHOW/7. Rio Tanama, Utuado.jpg" alt="Tubing en Río Tanamá, Utuado">
+					<div class="slice-caption">
+						<span class="slice-town">Utuado</span>
+						<h3 class="slice-place">Río Tanamá</h3>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<!--=========================
+			Sección de Proximos Eventos
+		===========================-->
+		<section class="events-section">
+			<h2 class="events-heading">Nuestros próximos eventos</h2>
+
+			<div class="events-carousel">
+				<!-- Flecha de navegación lado izquierdo -->
+				<button type="button" class="events-arrow events-prev" aria-label="Evento anterior">&#10094;</button>
+
+				<!-- Sliding Viewport -->
+				<div class="events-viewport">
+					<div class="events-track" id="events-track">
+
+						<!-- Evento 1: Sábado, 19 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Sábado, 19 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/Cañon Las Bocas, barranquitas.JPG"
+										alt="Cañón Las Bocas en Barranquitas">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Barranquitas, PR</span>
+										<h3 class="event-title">Cañón Las Bocas</h3>
+										<p class="event-desc">
+											Atrévete a enfrentar un nuevo reto en este tour guiado de cañonismo por Barranquitas. Un tour
+											guiado ofreciendo 6 rápeles a través del cañón Las Bocas.
+										<ul>
+											<li><B>Dificultad</B>: <span style="color: orange">Intermedio~Avanzado</span></li>
+											<li><B>Recorrido</B>: 6 hrs</li>
+										</ul>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-19" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Evento 2: Domingo, 20 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Domingo, 20 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/Charco La Iglesia, Orocovis.jpg"
+										alt="Charco La Iglesia en Orocovis">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Orocovis, PR</span>
+										<h3 class="event-title">Charco La Iglesia</h3>
+										<p class="event-desc">
+											Acompáñenos a visitar uno de los charcos más lindos en Orocovis. Estaremos haciendo hike a través
+											del río Culebras hasta llegar a Charco La Iglesia.
+											<li><B>Dificultad</B>: <span style="color: yellow">Basico~Intermedio</span></li>
+											<li><B>Recorrido</B>: 5 hrs</li>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-20" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Evento 3: Sábado, 26 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Sábado, 26 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/Cueva Alta, Utuado.jpg" alt="Cueva Alta en Utuado">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Utuado, PR</span>
+										<h3 class="event-title">Cueva Alta</h3>
+										<p class="event-desc">
+											¡Para los amantes del caving! Visitaremos una de las cuevas impresionantes del pueblo de Utuado.
+											<li><B>Dificultad</B>: <span style="color: greenyellow">Básico</span></li>
+											<li><B>Recorrido</B>: 6 hrs</li>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-26" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<!-- Evento 4: Domingo, 27 de diciembre -->
+						<article class="event-slide">
+							<p class="event-date">Domingo, 27 de diciembre</p>
+							<div class="event-body">
+								<div class="event-image-box">
+									<img src="assets/images/UpcomingEvents/via Ferrata, Naguabo.jpg" alt="Vía Ferrata en Naguabo">
+								</div>
+								<div class="event-details">
+									<div class="event-copy">
+										<span class="event-location">Naguabo, PR</span>
+										<h3 class="event-title">Vía Ferrata</h3>
+										<p class="event-desc">
+											No te pierdas la mejor aventura que experienciarás, una aventura completa de cañonismo, zipline y
+											senderismo.
+											<li><B>Dificultad</B>: <span style="color: orangered">Avanzado~Extremo</span></li>
+											<li><B>Recorrido</B>: 7~12 hrs</li>
+										</p>
+									</div>
+									<div class="event-actions">
+										<a href="pages/reservar.html?fecha=2026-12-27" class="event-btn">Reservar</a>
+									</div>
+								</div>
+							</div>
+						</article>
+
+					</div>
+				</div>
+
+				<!-- Flecha de navegación lado derecho -->
+				<button type="button" class="events-arrow events-next" aria-label="Siguiente evento">&#10095;</button>
+			</div>
+		</section>
+	</main>
+
+
+	<footer class="site-footer">
+		<div class="footer-container">
+
+			<!-- Area para unirse al mailing list -->
+			<div class="footer-newsletter">
+				<label for="newsletter-email" class="newsletter-label">Únete a nuestra lista de correo</label>
+				<form id="newsletter-form" class="newsletter-form">
+					<input type="email" id="newsletter-email" placeholder="Ingresa tu correo aquí*" required>
+					<button type="submit">Suscribirme</button>
+				</form>
+				<p id="newsletter-message" class="newsletter-thanks" hidden>¡Gracias por suscribirte!</p>
+			</div>
+
+			<!-- Area para redes sociales -->
+			<div class="footer-social-block">
+				<div class="social-links">
+					<a href="http://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+						title="Instagram" style="transform: scale(1.20);">
+						<img src="https://cdn-icons-png.flaticon.com/512/4138/4138124.png" alt="Instagram">
+					</a>
+					<a href="http://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+						title="Facebook">
+						<img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook">
+					</a>
+					<a href="https://whatsappbusiness.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+						title="WhatsApp">
+						<img src="https://cdn-icons-png.flaticon.com/512/15707/15707820.png" alt="WhatsApp">
+					</a>
+					<a href="https://business.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+						title="TikTok" style="filter: invert(1); transform: scale(1.05);">
+						<img src="https://cdn-icons-png.flaticon.com/512/3116/3116491.png" alt="TikTok">
+					</a>
+				</div>
+				<p class="footer-copy">© 2026 por Xplora Puerto Rico.</p>
+			</div>
+		</div>
+	</footer>
+</body>
+
+</html>
