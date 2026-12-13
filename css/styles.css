@@ -696,7 +696,7 @@ main {
 }
 
 /* Ajustes para pantallas pequeñas */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
 	.site-footer {
 		padding: 36px 18px;
 	}
